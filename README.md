@@ -115,3 +115,5 @@ Category: ESP32 | IoT | Embedded Systems
 Hardware: ESP32 DevKit V1
 
 Vision to Reality – Rajan Robotics
+
+![ESP32 PIR Motion Detection Security Alert](ESP32-WiFi-PIR-Motion-Detection-Security-Alert.png)
